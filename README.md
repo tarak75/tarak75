@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="TARAKCAN — Design, Code, Create"/>
+<img src="assets/banner-v2.svg" width="100%" alt="TARAKCAN — Design, Code, Create"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=36D9D0&center=true&vCenter=true&width=650&lines=TARAKCAN+here!;Web+Developer+%26+UI%2FUX+Designer;Design.+Code.+Create.)](https://www.tarakcan.ru)
 
