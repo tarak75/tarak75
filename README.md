@@ -13,7 +13,7 @@
 
 ## 💫 About me
 
-<img align="right" width="245" src="assets/developer.svg" alt="Developer at a neon workstation"/>
+<img align="right" width="245" src="https://raw.githubusercontent.com/tarak75/tarak75.github.io/main/images/profile.png" alt="Md Tarak Hossain"/>
 
 - 💻 Web developer and UI/UX designer creating modern, functional digital experiences.
 - 🎓 Studying IT in Design at Kosygin Russian State University, Moscow.
