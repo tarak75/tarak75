@@ -20,6 +20,7 @@
 - 🎨 Combining clean code, thoughtful interfaces and visual aesthetics.
 - 🌐 Experience with news and sports websites for audiences in Bangladesh and Russia.
 - 🌍 Participant, OIC Youth Scientific Congress 2025, Kazan.
+- 🏅 Student of the Year — Finalist.
 - 🤝 Available for freelance projects, contracts, consulting and collaboration.
 
 <br clear="all"/>
@@ -90,6 +91,16 @@
 <img width="65%" src="https://raw.githubusercontent.com/tarak75/tarak75.github.io/main/images/experience-kazan.jpg" alt="OIC Youth Scientific Congress 2025, Kazan"/>
 
 **OIC Youth Scientific Congress · Kazan · 2025**
+
+</div>
+
+### 🏅 Student of the Year — Finalist
+
+<div align="center">
+
+![Student of the Year Finalist](https://img.shields.io/badge/Student_of_the_Year-FINALIST-B8860B?style=for-the-badge)
+
+**Student of the Year — Finalist**
 
 </div>
 
